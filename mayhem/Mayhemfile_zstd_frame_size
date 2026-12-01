@@ -1,0 +1,10 @@
+project: savantenvs/DirectStorage
+target: zstd_frame_size
+
+cmds:
+  - cmd: /mayhem/fuzz_zstd_frame_size
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zstd_frame_size/testsuite

@@ -1,0 +1,10 @@
+project: savantenvs/DirectStorage
+target: ci_manifest
+
+cmds:
+  - cmd: /mayhem/fuzz_ci_manifest
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ci_manifest/testsuite

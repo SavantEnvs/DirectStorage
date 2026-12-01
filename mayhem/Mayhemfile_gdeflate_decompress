@@ -1,0 +1,10 @@
+project: savantenvs/DirectStorage
+target: gdeflate_decompress
+
+cmds:
+  - cmd: /mayhem/fuzz_gdeflate_decompress
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gdeflate_decompress/testsuite

@@ -1,0 +1,10 @@
+project: savantenvs/DirectStorage
+target: zstdgpu_frames
+
+cmds:
+  - cmd: /mayhem/fuzz_zstdgpu_frames
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zstdgpu_frames/testsuite

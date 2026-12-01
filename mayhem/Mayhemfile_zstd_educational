@@ -1,0 +1,11 @@
+project: savantenvs/DirectStorage
+target: zstd_educational
+
+cmds:
+  - cmd: /mayhem/zstd_educational @@
+    afl: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zstd_educational/testsuite

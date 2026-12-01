@@ -1,0 +1,6 @@
+project: savantenvs/DirectStorage
+target: gdeflate_roundtrip
+
+cmds:
+  - cmd: /mayhem/fuzz_gdeflate_roundtrip
+    libfuzzer: true
